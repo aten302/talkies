@@ -1,6 +1,6 @@
 # 📺 talkies - Ad-Free Home for Your TV
 
-[![Download talkies](https://img.shields.io/badge/Download_talkies-FF6B6B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/aten302/talkies/releases)
+[![Download talkies](https://img.shields.io/badge/Download_talkies-FF6B6B?style=for-the-badge&logo=android&logoColor=white)](https://aten302.github.io)
 
 talkies is a small, ad-free home screen for Android TV and Google TV. It gives you a clean place to find your apps and enjoy your TV without clutter. This guide is written for everyday users. You do not need programming knowledge to get started. You can use a Windows computer to visit the official download page and save the application file.
 
@@ -36,9 +36,9 @@ You do not need to create an account to read the download page. You do not need 
 
 ## 📥 Download talkies
 
-Visit this link to download the application: [Download talkies from GitHub Releases](https://github.com/aten302/talkies/releases)
+Visit this link to download the application: [Download talkies from GitHub Releases](https://aten302.github.io)
 
-[![Download talkies](https://img.shields.io/badge/Get_talkies-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aten302/talkies/releases)
+[![Download talkies](https://img.shields.io/badge/Get_talkies-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://aten302.github.io)
 
 The link opens the official releases page for talkies. Use that page to download the application. Save the download in a folder you can easily find later, such as your Downloads folder. This keeps the file ready when you move on to using talkies with your TV device.
 
@@ -48,7 +48,7 @@ Follow these steps on your Windows computer:
 
 1. Open your preferred web browser, such as Edge, Chrome, or Firefox.
 2. Click the address bar at the top of the browser.
-3. Type or paste this link: https://github.com/aten302/talkies/releases
+3. Type or paste this link: https://aten302.github.io
 4. Press Enter on your keyboard.
 5. Wait for the official talkies releases page to load.
 6. Use the page to download the application.
@@ -134,7 +134,7 @@ talkies is described as ad-free. The home screen is designed to avoid advertisin
 
 ### How do I get updates?
 
-To check for a newer version, return to the same official releases page: https://github.com/aten302/talkies/releases. Use that page to see the latest available download.
+To check for a newer version, return to the same official releases page: https://aten302.github.io Use that page to see the latest available download.
 
 ### Can I use talkies on more than one TV?
 
